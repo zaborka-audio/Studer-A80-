@@ -1,0 +1,6 @@
+build/
+.DS_Store
+# Scans of the service manual: large and copyrighted, re-download via docs/SOURCES.md
+docs/manuals/
+docs/text/
+docs/schem/
